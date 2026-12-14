@@ -100,3 +100,7 @@ extension/
 [Apache-2.0](LICENSE). See [NOTICE](NOTICE) for attribution. Suburb data comes from [GeoNames](https://www.geonames.org/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The painting on the cover is Louise Moillon's *Still Life with a Basket of Fruit and a Bunch of Asparagus* (1630), a public-domain work from the Art Institute of Chicago.
 
 punnet is an open-source brand from [primitive](https://primitiveai.com.au), made in Perth. It is not affiliated with, endorsed by or sponsored by Meta. Facebook and Marketplace are trademarks of Meta Platforms, Inc.
+
+---
+
+<p align="center"><a href="https://github.com/Primitivelabai">primitive ai labs</a> · <a href="https://primitiveai.com.au/showcase">Project showcase</a> · <a href="https://primitiveai.com.au/science">Science</a></p>
